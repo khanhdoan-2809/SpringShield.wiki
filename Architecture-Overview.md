@@ -1,4 +1,3 @@
-# Architecture Overview
 ##  API Gateway (Spring Cloud Gateway)
 * Validates JWT before forwarding requests.
 * Routes requests to appropriate microservices
